@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn
+python-dotenv
+supabase
+numpy
+pandas
+scikit-learn
+joblib
+python-multipart
+httpx
+pydantic
